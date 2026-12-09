@@ -64,10 +64,10 @@ export default function DataAcademy() {
           <div className="relative flex flex-col items-start gap-8 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-2xl">
               <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-sm">
-                <span className="rounded-full bg-red-500 px-2 py-0.5 text-xs font-bold">
-                  Closed
+                <span className="bg-accent-500 rounded-full px-2 py-0.5 text-xs font-bold">
+                  3rd Cohort
                 </span>
-                <span>Applications Closed</span>
+                <span>Now Enrolling, closes Jan 17</span>
               </div>
 
               <h2
@@ -85,13 +85,14 @@ export default function DataAcademy() {
             </div>
 
             <div className="flex flex-col gap-3 sm:flex-row">
-              <button
-                type="button"
-                disabled
-                className="w-full cursor-not-allowed rounded-lg bg-gray-500 px-8 py-3.5 text-sm font-bold text-white opacity-70 sm:w-auto"
-              >
-                Applications Closed
-              </button>
+              <Link href="/services/data-academy#enroll">
+                <button
+                  type="button"
+                  className="bg-accent-500 hover:bg-accent-600 w-full cursor-pointer rounded-lg px-8 py-3.5 text-sm font-bold text-white transition-colors sm:w-auto"
+                >
+                  Join the Next Cohort
+                </button>
+              </Link>
 
               <Link href="/services/data-academy#curriculum">
                 <button
