@@ -2,9 +2,9 @@
 
 import { useEffect, useState } from 'react'
 
-// Classes start Sept 7, 2026, 00:00 WAT (UTC+1). Adjust here if the exact
+// Classes start Jan 26, 2027, 00:00 WAT (UTC+1). Adjust here if the exact
 // kickoff time changes.
-const START_DATE = new Date('2026-09-07T00:00:00+01:00')
+const START_DATE = new Date('2027-01-26T00:00:00+01:00')
 
 type TimeLeft = {
   days: number
@@ -55,7 +55,7 @@ export default function CountdownToStart() {
   return (
     <div className="mb-12 flex flex-col items-center gap-3">
       <span className="text-xs font-semibold tracking-wider text-gray-400 uppercase">
-        Classes start Sept 7, 2026
+        Classes start Jan 26, 2027
       </span>
       <div className="flex justify-center gap-6 text-center sm:gap-8">
         {units.map((unit) => (

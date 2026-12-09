@@ -7,12 +7,14 @@ import {
   Award,
   CheckCircle,
   Calendar,
+  ChevronRight,
   Globe,
   Shield,
   Lightbulb,
   BarChart3,
 } from 'lucide-react'
 import siteMetadata from 'data/siteMetadata'
+import CountdownToStart from 'components/data-academy/CountdownToStart'
 
 export const metadata = genPageMetadata({
   title: 'Tonative Data Academy',
@@ -35,7 +37,7 @@ export const metadata = genPageMetadata({
 const curriculumWeeks = [
   {
     week: 'Pre-requisite',
-    date: 'Sep 6',
+    date: 'Jan 25',
     topic: 'Onboarding & Program Kick-off',
     description:
       'Introduction to the program and soft skills, including the Google Workspace environment and communication channels such as email and Slack.',
@@ -43,7 +45,7 @@ const curriculumWeeks = [
   },
   {
     week: 'Week 1',
-    date: 'Sep 7 – 11',
+    date: 'Jan 26 – 29',
     topic: 'Introduction to Language',
     description:
       'African languages and linguistics, phonetics, morphology, orthography, and language variation (dialects, registers, sociolinguistics).',
@@ -51,7 +53,7 @@ const curriculumWeeks = [
   },
   {
     week: 'Week 2',
-    date: 'Sep 14 – 18',
+    date: 'Feb 1 – 5',
     topic: 'Introduction to NLP',
     description:
       'Introduction to Artificial Intelligence, Machine Learning, and Deep Learning; intro to NLP; structured vs. unstructured and quantitative vs. qualitative data; data preprocessing; types of language datasets (audio, text, MT) and corpus-based approaches; training vs. evaluation (benchmarking) datasets; and dataset documentation, including Hugging Face.',
@@ -59,7 +61,7 @@ const curriculumWeeks = [
   },
   {
     week: 'Week 3',
-    date: 'Sep 21 – 25',
+    date: 'Feb 8 – 12',
     topic: 'African Data Collection & Preparation',
     description:
       'Audio data curation (recording tools, audio format, background noise, noise cancellation, sample rates) and text data types and curation methods; data validation for audio and text through automated and manual methods; and quality control frameworks.',
@@ -67,7 +69,7 @@ const curriculumWeeks = [
   },
   {
     week: 'Week 4',
-    date: 'Sep 28 – Oct 2',
+    date: 'Feb 15 – 19',
     topic: 'Data Ethics and Governance',
     description:
       'Data policy and governance frameworks, data law, and data quality principles (consistency, coverage, edge cases); ethics around consent, data ownership, cultural sensitivity, and community benefit; and equitable licensing frameworks for African data, including Creative Commons and novel frameworks like NOODL and Esethu.',
@@ -75,7 +77,7 @@ const curriculumWeeks = [
   },
   {
     week: 'Week 5',
-    date: 'Oct 5 – 9',
+    date: 'Feb 22 – 26',
     topic: 'Data Annotation Tools & Techniques',
     description:
       'Hands-on training with industry-standard tools (Label Studio, Prodigy, or custom platforms); text classification and PoS tagging; named entity recognition for African contexts; sentiment analysis considerations across cultures; machine translation annotation and evaluation; plus further reading on speech, image, and video annotation.',
@@ -83,7 +85,7 @@ const curriculumWeeks = [
   },
   {
     week: 'Week 6',
-    date: 'Oct 12 – 16',
+    date: 'Mar 1 – 5',
     topic: 'Capstone Project',
     description:
       'Data documentation and open-source data translation, validation, and publication on Hugging Face to close out the program.',
@@ -150,10 +152,10 @@ export default function DataAcademyPage() {
           <div className="mx-auto max-w-4xl text-center">
             {/* Badge */}
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-medium text-white backdrop-blur-sm">
-              <span className="rounded-full bg-red-500 px-2 py-0.5 text-xs font-bold text-white">
-                Closed
+              <span className="bg-accent-500 rounded-full px-2 py-0.5 text-xs font-bold text-white">
+                3rd Cohort
               </span>
-              <span>Applications Closed</span>
+              <span>Applications Open</span>
             </div>
 
             <h1
@@ -173,17 +175,17 @@ export default function DataAcademyPage() {
               applications.
             </p>
 
-            {/* Countdown removed because applications are closed */}
+            {/* Countdown to kickoff */}
+            <CountdownToStart />
 
             {/* CTA Buttons */}
             <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <button
-                type="button"
-                disabled
-                className="inline-flex cursor-not-allowed items-center gap-2 rounded-lg bg-gray-500 px-8 py-4 text-base font-bold text-white opacity-70"
-              >
-                Applications Closed
-              </button>
+              <Link href="#enroll">
+                <button className="bg-accent-500 hover:bg-accent-600 inline-flex cursor-pointer items-center gap-2 rounded-lg px-8 py-4 text-base font-bold text-white shadow-lg transition-all hover:shadow-xl">
+                  Join the Next Cohort
+                  <ChevronRight className="h-5 w-5" />
+                </button>
+              </Link>
 
               <Link href="#curriculum">
                 <button className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-white/30 bg-white/10 px-8 py-4 text-base font-medium text-white backdrop-blur-sm transition-all hover:bg-white/20">
@@ -253,9 +255,9 @@ export default function DataAcademyPage() {
                   This program is designed to be completed over 6 weeks (plus a pre-requisite
                   onboarding session) through a blend of <strong>live online sessions</strong>,
                   self-paced reading materials, and interactive projects. Onboarding takes place on{' '}
-                  <strong>September 6, 2026</strong>, with weekly teaching running from{' '}
-                  <strong>September 7 to October 16, 2026</strong>. Registration closes{' '}
-                  <strong>August 30, 2026</strong>.
+                  <strong>January 25, 2027</strong>, with weekly teaching running from{' '}
+                  <strong>January 26 to March 5, 2027</strong>. Registration closes{' '}
+                  <strong>January 17, 2027</strong>.
                 </p>
 
                 <p className="leading-relaxed">
@@ -372,9 +374,8 @@ export default function DataAcademyPage() {
             </h2>
 
             <p className="mx-auto max-w-2xl text-gray-600 dark:text-gray-400">
-              A pre-requisite onboarding session plus 6 weekly modules, running September 6 –
-              October 16, 2026, covering everything from African linguistics to capstone project
-              delivery.
+              A pre-requisite onboarding session plus 6 weekly modules, running January 25 – March
+              5, 2027, covering everything from African linguistics to capstone project delivery.
             </p>
           </div>
 
@@ -399,7 +400,7 @@ export default function DataAcademyPage() {
                         </span>
 
                         <span className="text-xs text-gray-500 dark:text-gray-400">
-                          {item.date}, 2026
+                          {item.date}, 2027
                         </span>
                       </div>
 
@@ -567,19 +568,20 @@ export default function DataAcademyPage() {
           </h2>
 
           <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-gray-300">
-            Applications for the 2nd cohort of the Tonative Data Academy are now closed.
+            Join the 3rd cohort of the Tonative Data Academy. No prior experience required, just a
+            passion for African languages and AI.
           </p>
 
           {/* Enrollment Status Card */}
           <div className="mx-auto max-w-md rounded-2xl border border-white/20 bg-white/10 p-8 backdrop-blur-sm">
             <div className="mb-2 text-sm font-medium tracking-wider text-gray-300 uppercase">
-              2nd Cohort
+              3rd Cohort
             </div>
 
-            <div className="mb-1 text-3xl font-bold text-white">Applications Closed</div>
+            <div className="mb-1 text-5xl font-bold text-white">$40</div>
 
             <div className="mb-6 text-sm text-gray-400">
-              Registration for this cohort closed on August 30, 2026.
+              Limited spots available. Registration closes January 17, 2027
             </div>
 
             <ul className="mb-8 space-y-3 text-left text-sm text-gray-300">
@@ -598,13 +600,11 @@ export default function DataAcademyPage() {
               ))}
             </ul>
 
-            <button
-              type="button"
-              disabled
-              className="w-full cursor-not-allowed rounded-lg bg-gray-500 py-4 text-base font-bold text-white opacity-70"
-            >
-              Applications Closed
-            </button>
+            <a href="https://forms.gle/6GEQ43fD5pTryVvq5" target="_blank" rel="noopener noreferrer">
+              <button className="bg-accent-500 hover:bg-accent-600 w-full cursor-pointer rounded-lg py-4 text-base font-bold text-white shadow-lg transition-all hover:shadow-xl">
+                Join the Next Cohort
+              </button>
+            </a>
 
             <p className="mt-4 text-xs text-gray-400">
               Questions? Email{' '}
