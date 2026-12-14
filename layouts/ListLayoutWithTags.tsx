@@ -207,6 +207,8 @@ export default function ListLayoutWithTags({
         <div className="space-y-8">
           {filteredPosts.map((post) => {
             const { slug, date, title, summary, tags, images } = post
+            const href = post.link || `/research/${slug}`
+            const linkLabel = post.linkLabel || 'Read Full Article'
             const imageUrl =
               images?.[0] || 'https://images.unsplash.com/photo-1516414447565-b14be0adf13e?w=600'
 
@@ -233,7 +235,7 @@ export default function ListLayoutWithTags({
                   )}
 
                   {/* Title */}
-                  <Link href={`/research/${slug}`} className="block">
+                  <Link href={href} className="block">
                     <h3 className="group-hover:text-primary-700 dark:group-hover:text-primary-400 mb-4 text-xl leading-tight font-bold text-gray-900 transition-colors md:text-2xl dark:text-white">
                       {title}
                     </h3>
@@ -251,10 +253,10 @@ export default function ListLayoutWithTags({
 
                   {/* Read More Link */}
                   <Link
-                    href={`/research/${slug}`}
+                    href={href}
                     className="group/link text-primary-700 hover:text-primary-900 dark:text-primary-400 dark:hover:text-primary-300 inline-flex items-center text-sm font-semibold transition-colors md:text-base"
                   >
-                    <span>Read Full Article</span>
+                    <span>{linkLabel}</span>
                     <svg
                       className="ml-2 h-5 w-5 transition-transform group-hover/link:translate-x-1"
                       fill="none"
