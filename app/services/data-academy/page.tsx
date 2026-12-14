@@ -554,6 +554,27 @@ export default function DataAcademyPage() {
         </div>
       </section>
 
+      {/* Past Cohort Posters */}
+      <section className="py-16">
+        <div className="container mx-auto px-6 text-center sm:px-8">
+          <h2
+            className="text-primary-900 mb-4 text-3xl font-bold sm:text-4xl dark:text-white"
+            style={{ fontFamily: 'var(--font-header)' }}
+          >
+            See What Past Cohorts Built
+          </h2>
+          <p className="mx-auto mb-8 max-w-2xl text-gray-600 dark:text-gray-400">
+            Every cohort ends with a capstone poster presenting an African language dataset the
+            participants curated themselves.
+          </p>
+          <Link href="/posters">
+            <button className="bg-primary-600 hover:bg-primary-700 inline-flex cursor-pointer items-center gap-2 rounded-lg px-8 py-4 text-base font-bold text-white shadow-sm transition-colors">
+              View Student Posters
+            </button>
+          </Link>
+        </div>
+      </section>
+
       {/* Enrollment / CTA Section */}
       <section
         id="enroll"

@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const, // Fixed with 'as const'
     }))
 
-  const routes = ['', 'research', 'projects', 'tags'].map((route) => ({
+  const routes = ['', 'research', 'projects', 'tags', 'posters'].map((route) => ({
     url: `${siteUrl}${route.startsWith('/') ? '' : '/'}${route}`,
     lastModified: new Date().toISOString().split('T')[0],
     changeFrequency: 'daily' as const, // Fixed with 'as const'
