@@ -62,6 +62,16 @@ const nextConfig = {
     }
     return config
   },
+  async redirects() {
+    return [
+      // The posters page moved under Data Academy; keep the old link working
+      {
+        source: '/posters',
+        destination: '/services/data-academy/posters',
+        permanent: true,
+      },
+    ]
+  },
   async rewrites() {
     return [
       {
