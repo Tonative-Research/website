@@ -1,4 +1,4 @@
-// Tonative Data Academy capstone posters, shown on /posters.
+// Tonative Data Academy capstone posters, shown on /services/data-academy/posters.
 // Add new cohorts' posters here; the page sorts and filters by year.
 
 export type Poster = {

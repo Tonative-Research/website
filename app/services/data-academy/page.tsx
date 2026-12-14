@@ -567,7 +567,7 @@ export default function DataAcademyPage() {
             Every cohort ends with a capstone poster presenting an African language dataset the
             participants curated themselves.
           </p>
-          <Link href="/posters">
+          <Link href="/services/data-academy/posters">
             <button className="bg-primary-600 hover:bg-primary-700 inline-flex cursor-pointer items-center gap-2 rounded-lg px-8 py-4 text-base font-bold text-white shadow-sm transition-colors">
               View Student Posters
             </button>
