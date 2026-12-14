@@ -109,6 +109,9 @@ export const Blog = defineDocumentType(() => ({
     layout: { type: 'string' },
     bibliography: { type: 'string' },
     canonicalUrl: { type: 'string' },
+    // Optional: send the Research list card to another page instead of the post
+    link: { type: 'string' },
+    linkLabel: { type: 'string' },
   },
   computedFields: {
     ...computedFields,
