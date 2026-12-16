@@ -37,7 +37,7 @@ export default function DatasetToolsMain() {
     {
       name: 'Ushauri',
       description:
-        'Dholuo question-and-answer speech recordings on everyday topics such as agriculture, finance, education and transport',
+        '50 Dholuo question-and-answer pairs (100 audio clips with transcripts) across 10 everyday domains, including agriculture, finance, education, legal and transport',
       curationMethod: 'Commissioned',
       recordsCurated: '50',
       languages: 'Dholuo',
@@ -56,7 +56,7 @@ export default function DatasetToolsMain() {
       name: 'Hausa TTS',
       description: 'Hausa speech recordings with transcripts for text-to-speech (TTS) research',
       curationMethod: 'Commissioned',
-      recordsCurated: '5',
+      recordsCurated: '50',
       languages: 'Hausa',
       dataType: 'Speech + Transcript',
       validation: 'Human QA',
