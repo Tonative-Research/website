@@ -35,6 +35,41 @@ export default function DatasetToolsMain() {
 
   const datasets: Dataset[] = [
     {
+      name: 'Ushauri',
+      description:
+        'Dholuo question-and-answer speech recordings on everyday topics such as agriculture, finance, education and transport',
+      curationMethod: 'Commissioned',
+      recordsCurated: '50',
+      languages: 'Dholuo',
+      dataType: 'Speech + Transcript',
+      validation: 'Human QA',
+      access: 'Commercial',
+      tags: ['Commercial', 'Speech', 'Human QA'],
+      action: {
+        label: 'Preview Sample',
+        href: 'https://huggingface.co/datasets/tonative/ushauri',
+      },
+      curationYear: '2026',
+      licensing: 'CC BY-NC-ND 4.0',
+    },
+    {
+      name: 'Hausa TTS',
+      description: 'Hausa speech recordings with transcripts for text-to-speech (TTS) research',
+      curationMethod: 'Commissioned',
+      recordsCurated: '5',
+      languages: 'Hausa',
+      dataType: 'Speech + Transcript',
+      validation: 'Human QA',
+      access: 'Commercial',
+      tags: ['Commercial', 'Speech', 'Human QA'],
+      action: {
+        label: 'Preview Sample',
+        href: 'https://drive.google.com/drive/folders/13VO_oyYSa7vXOZ7IR3fATdCmYkDJI5xs',
+      },
+      curationYear: '2026',
+      licensing: 'CC BY-NC-ND 4.0',
+    },
+    {
       name: 'African Storytelling',
       description:
         'Multilingual dataset of African contemporary and folk stories featuring 5–10 minute natural narrations for ASR, TTS, and speech-text alignment research',
